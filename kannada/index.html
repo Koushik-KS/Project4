@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+  <meta charset="UTF-8">
+  <title>ಲಾಗಿನ್ ಪುಟ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="login-container">
+    <h2>ದಯವಿಟ್ಟು ಲಾಗಿನ್ ಮಾಡಿ</h2>
+    <form id="loginForm">
+      <label for="username">ಬಳಕೆದಾರ ಹೆಸರು:</label>
+      <input type="text" id="username" name="username" required>
+
+      <label for="password">ಪಾಸ್ವರ್ಡ್:</label>
+      <input type="password" id="password" name="password" required>
+
+      <button type="submit">ಲಾಗಿನ್</button>
+    </form>
+  </div>
+
+  <div class="search-section" style="display:none;">
+    <h2>ಹುಡುಕು</h2>
+    <input type="text" id="searchBar" placeholder="ಇಲ್ಲಿ ಹುಡುಕಿ...">
+    <ul id="results"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
